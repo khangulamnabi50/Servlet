@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="https://jakarta.ee/xml/ns/jakartaee" xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd" id="WebApp_ID" version="6.0">
+  <display-name>Prog6</display-name>
+  <welcome-file-list>
+    <welcome-file>index.html</welcome-file>
+  </welcome-file-list>
+  <!-- 
+  <context-param>
+      <param-name>website</param-name>
+      <param-value>jtcindia.org</param-value>
+    </context-param>
+  <servlet>
+    <servlet-name>hello</servlet-name>
+    <servlet-class>com.jtc.servlet.p1.HelloServlet</servlet-class>
+    <init-param>
+      <param-name>email</param-name>
+      <param-value>som@gmail.com</param-value>
+    </init-param>
+    <load-on-startup>1</load-on-startup>
+  </servlet>
+  
+  <servlet>
+    <servlet-name>hai</servlet-name>
+    <servlet-class>com.jtc.servlet.p1.HaiServlet</servlet-class>
+    <init-param>
+      <param-name>email</param-name>
+      <param-value>hai@gmail.com</param-value>
+    </init-param>
+    <load-on-startup>2</load-on-startup>
+  </servlet>
+  
+  <servlet-mapping>
+     <servlet-name>hai</servlet-name>
+     <url-pattern>/hai.jtc</url-pattern>
+  </servlet-mapping>
+  
+   <servlet-mapping>
+     <servlet-name>hello</servlet-name>
+     <url-pattern>/hello.jtc</url-pattern>
+  </servlet-mapping>
+  
+   -->
+  
+  
+</web-app>
